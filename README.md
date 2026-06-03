@@ -1,0 +1,1 @@
+# solana-whale-tracker\n\nMonitor whale wallet transactions on Solana blockchain\n\n## Usage\n```bash\npython main.py\n```
